@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pm_background">#FF080B18</color>
+    <color name="pm_surface">#FF11172A</color>
+    <color name="pm_primary_purple">#FF762BFF</color>
+    <color name="ic_launcher_background">#FF080B18</color>
+</resources>

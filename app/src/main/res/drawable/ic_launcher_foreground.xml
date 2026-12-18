@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Иконка PyMaster: неоновая фиолетовая «пластина» с символом кода «>_» -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Свечение -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#33762BFF"
+        android:strokeWidth="10"
+        android:pathData="M34,30 L74,30 Q82,30 82,38 L82,70 Q82,78 74,78 L34,78 Q26,78 26,70 L26,38 Q26,30 34,30 Z" />
+
+    <!-- Основная пластина -->
+    <path
+        android:fillColor="#FF1E1640"
+        android:strokeColor="#FF762BFF"
+        android:strokeWidth="3"
+        android:pathData="M34,30 L74,30 Q82,30 82,38 L82,70 Q82,78 74,78 L34,78 Q26,78 26,70 L26,38 Q26,30 34,30 Z" />
+
+    <!-- Символ «>» -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF20D5E8"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M42,44 L52,54 L42,64" />
+
+    <!-- Подчёркивание «_» -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF168BFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M58,64 L68,64" />
+</vector>

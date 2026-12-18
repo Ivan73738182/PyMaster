@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Общие -->
+    <string name="app_name">PyMaster</string>
+    <string name="back">Назад</string>
+    <string name="percent_format">%1$d%%</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="dialog_close">Закрыть</string>
+    <string name="dialog_save">Сохранить</string>
+    <string name="filter_all">Все</string>
+    <string name="task_solved_chip">Решено</string>
+    <string name="xp_chip">+%1$d XP</string>
+    <string name="xp_gained_big">+%1$d XP</string>
+    <string name="course_progress_line">Пройдено %1$d из %2$d</string>
+    <string name="stat_lessons_label">Уроков</string>
+    <string name="stat_exercises_label">Заданий</string>
+    <string name="stat_xp_label">XP</string>
+
+    <!-- Нижняя навигация -->
+    <string name="tab_home">Главная</string>
+    <string name="tab_courses">Курсы</string>
+    <string name="tab_practice">Практика</string>
+    <string name="tab_profile">Профиль</string>
+
+    <!-- Статусы -->
+    <string name="status_not_started">Не начат</string>
+    <string name="status_in_progress">В процессе</string>
+    <string name="status_completed">Завершён</string>
+    <string name="status_locked">Закрыт</string>
+
+    <!-- Уведомления -->
+    <string name="notif_channel_name">Прогресс PyMaster</string>
+    <string name="notif_channel_description">Награды, достижения и новые уровни</string>
+    <string name="notifications_title">Уведомления</string>
+    <string name="notifications_empty_title">Пока тихо</string>
+    <string name="notifications_empty_message">Здесь сохраняются награды, достижения и новые уровни. Записи остаются, даже если системные уведомления выключены.</string>
+
+    <!-- Награды (оверлей) -->
+    <string name="reward_label_xp">Получено XP</string>
+    <string name="reward_label_achievement">Новое достижение</string>
+    <string name="reward_label_level">Новый уровень</string>
+    <string name="reward_level_hint">Уровень %1$d. Так держать!</string>
+
+    <!-- Главная -->
+    <string name="home_greeting">Привет, %1$s!</string>
+    <string name="home_slogan">Учим Python шаг за шагом</string>
+    <string name="home_version_chip">Версия 1.0.0</string>
+    <string name="home_continue_title">Продолжить обучение</string>
+    <string name="home_continue_empty">Открой первый урок, и здесь появится кнопка продолжения.</string>
+    <string name="home_summary_title">Твой прогресс</string>
+    <string name="home_card_courses">Курсы</string>
+    <string name="home_card_courses_sub">Уроков: %1$d</string>
+    <string name="home_card_practice">Практика</string>
+    <string name="home_card_practice_sub">Решено %1$d из %2$d</string>
+    <string name="home_card_achievements">Достижения</string>
+    <string name="home_card_achievements_sub">Уровень %1$d · %2$s</string>
+    <string name="home_card_settings">Настройки</string>
+    <string name="home_card_settings_sub">Тема, уведомления, данные</string>
+
+    <!-- Курсы -->
+    <string name="courses_title">Курсы</string>
+    <string name="courses_empty_title">Курсов пока нет</string>
+    <string name="courses_empty_message">Список курсов пуст. Попробуй перезапустить приложение.</string>
+    <string name="course_not_found">Курс не найден</string>
+    <string name="course_lessons_title">Уроки</string>
+    <string name="course_outcomes_title">Что ты научишься делать</string>
+
+    <!-- Урок -->
+    <string name="lesson_title_format">Урок %1$d из %2$d</string>
+    <string name="lesson_short_title">Урок %1$d · %2$s</string>
+    <string name="lesson_short_title_format">Урок %1$d · %2$s</string>
+    <string name="lesson_not_found">Урок не найден</string>
+    <string name="lesson_locked_message">Этот урок откроется, когда пройдёшь предыдущий.</string>
+    <string name="lesson_tab_theory">Теория</string>
+    <string name="lesson_tab_example">Пример</string>
+    <string name="lesson_tab_practice">Практика</string>
+    <string name="lesson_simple_title">Простыми словами</string>
+    <string name="lesson_tip_label">Совет</string>
+    <string name="lesson_example_title">Пример кода</string>
+    <string name="lesson_example_explanation_title">Как это работает</string>
+    <string name="lesson_example_output_title">Результат</string>
+    <string name="lesson_practice_title">Практика</string>
+    <string name="lesson_practice_none">Для этого урока задания нет.</string>
+    <string name="lesson_practice_hint">Задание решается в редакторе. Код не запускается: решение проверяется по шаблонам.</string>
+    <string name="lesson_practice_open">Открыть задание</string>
+    <string name="lesson_practice_open_again">Вернуться к заданию</string>
+    <string name="lesson_complete">Завершить урок</string>
+    <string name="lesson_next">Следующий урок</string>
+    <string name="lesson_back_to_course">Назад к курсу</string>
+    <string name="lesson_completed_banner">Урок пройден</string>
+    <string name="lesson_complete_confirm_title">Завершить урок?</string>
+    <string name="lesson_complete_confirm_text">Урок отметится пройденным и откроет следующий. Вернуться к нему можно в любой момент.</string>
+    <string name="lesson_confirm_yes">Завершить</string>
+    <string name="lesson_favorite_add">Добавить в избранное</string>
+    <string name="lesson_favorite_remove">Убрать из избранного</string>
+
+    <!-- Задание и редактор -->
+    <string name="exercise_title_format">Задание %1$d из %2$d</string>
+    <string name="exercise_not_found">Задание не найдено</string>
+    <string name="exercise_condition_title">Условие</string>
+    <string name="exercise_editor_title">Редактор кода</string>
+    <string name="editor_template">Шаблон</string>
+    <string name="editor_clear">Очистить</string>
+    <string name="editor_save">Сохранить</string>
+    <string name="key_indent">Отступ</string>
+    <string name="draft_autosave_on">Черновик сохраняется сам</string>
+    <string name="draft_autosave_off">Автосохранение выключено</string>
+    <string name="draft_saved">Черновик сохранён</string>
+    <string name="hint_show">Подсказка</string>
+    <string name="hint_hide">Скрыть подсказку</string>
+    <string name="hint_title">Подсказка</string>
+    <string name="exercise_check">Проверить ответ</string>
+    <string name="exercise_success_title">Задание решено!</string>
+    <string name="exercise_success_text">Проверка пройдена. Код не запускался: решение проверено по шаблонам.</string>
+    <string name="exercise_xp_already">XP уже засчитаны ранее</string>
+    <string name="exercise_next">Следующее задание</string>
+    <string name="exercise_to_lesson">К уроку</string>
+    <string name="exercise_failed_title">Пока не получилось</string>
+    <string name="exercise_attempt_format">Попытка %1$d</string>
+    <string name="solution_show">Показать решение</string>
+    <string name="solution_hide">Скрыть решение</string>
+
+    <!-- Практика -->
+    <string name="practice_title">Практика</string>
+    <string name="practice_banner">Решай задания из уроков и получай XP. Каждое задание засчитывается один раз.</string>
+    <string name="practice_search_hint">Поиск задания</string>
+    <string name="practice_filter_unsolved">Не решены</string>
+    <string name="practice_filter_solved">Решены</string>
+    <string name="practice_solved_format">Решено %1$d из %2$d</string>
+    <string name="practice_empty_title">Ничего не найдено</string>
+    <string name="practice_empty_message">Попробуй другой запрос или сбрось фильтр.</string>
+    <string name="practice_lesson_label">Урок %1$d</string>
+    <string name="practice_locked">Закрыто</string>
+
+    <!-- Поиск -->
+    <string name="search_title">Поиск</string>
+    <string name="search_description">Поиск</string>
+    <string name="search_clear">Очистить поиск</string>
+    <string name="search_hint">Курсы, уроки, задания</string>
+    <string name="search_start_title">Что ищем?</string>
+    <string name="search_start_message">Введи название курса, урока или задания. Без запроса здесь показано избранное.</string>
+    <string name="search_nothing_title">Ничего не найдено</string>
+    <string name="search_nothing_message">Проверь написание или попробуй короче.</string>
+    <string name="search_section_courses">Курсы</string>
+    <string name="search_section_lessons">Уроки</string>
+    <string name="search_section_exercises">Задания</string>
+    <string name="search_favorites_title">Избранное</string>
+    <string name="search_lesson_format">Урок %1$d</string>
+
+    <!-- Прогресс -->
+    <string name="progress_title">Прогресс</string>
+    <string name="progress_courses_title">Курсы</string>
+    <string name="progress_history_title">История XP</string>
+    <string name="progress_history_empty_title">История пока пуста</string>
+    <string name="progress_history_empty_message">Здесь появятся начисления XP за уроки, задания и курсы.</string>
+    <string name="progress_overall_title">Общий прогресс по урокам</string>
+    <string name="progress_overall_format">%1$d из %2$d уроков</string>
+    <string name="progress_week_format">За неделю пройдено: %1$d</string>
+    <string name="progress_week_none">За последние семь дней уроков не было</string>
+    <string name="progress_stat_lessons">Уроков пройдено</string>
+    <string name="progress_stat_exercises">Заданий решено</string>
+    <string name="progress_stat_xp">Всего XP</string>
+    <string name="progress_stat_achievements">Достижений</string>
+    <string name="progress_level_format">Уровень %1$d · %2$s</string>
+    <string name="progress_level_max">Максимальный уровень</string>
+    <string name="progress_level_next">До следующего уровня: %1$d XP</string>
+    <string name="progress_activity_title">Активность за неделю</string>
+    <string name="progress_activity_hint">XP, заработанный по дням</string>
+
+    <!-- Достижения -->
+    <string name="achievements_title">Достижения</string>
+    <string name="achievements_summary_format">Открыто %1$d из %2$d</string>
+    <string name="achievements_summary_hint">Открываются автоматически по твоему прогрессу</string>
+    <string name="achievements_progress_format">%1$d из %2$d</string>
+    <string name="achievements_unlocked_on">Получено %1$s</string>
+    <string name="achievements_locked">Не получено</string>
+
+    <!-- Профиль -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_edit_name">Изменить имя</string>
+    <string name="profile_name_dialog_title">Имя в приложении</string>
+    <string name="profile_name_label">Имя</string>
+    <string name="profile_level_format">Уровень %1$d · %2$s</string>
+    <string name="profile_stat_xp">XP</string>
+    <string name="profile_stat_lessons">Уроков</string>
+    <string name="profile_stat_achievements">Достижений</string>
+    <string name="profile_courses_title">Курсы</string>
+    <string name="profile_achievements_title">Последние достижения</string>
+    <string name="profile_show_all">Все</string>
+    <string name="profile_no_achievements">Достижений пока нет. Первое откроется после первого урока.</string>
+    <string name="profile_favorites_title">Избранное</string>
+    <string name="profile_favorites_empty_title">Избранного пока нет</string>
+    <string name="profile_favorites_empty_message">Нажми на звёздочку на экране урока, чтобы сохранить его сюда.</string>
+    <string name="profile_link_progress">Прогресс и статистика</string>
+    <string name="profile_link_achievements">Все достижения</string>
+    <string name="profile_link_settings">Настройки</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_profile">Профиль</string>
+    <string name="settings_name">Имя</string>
+    <string name="settings_section_appearance">Оформление</string>
+    <string name="settings_dark_theme">Тёмная тема</string>
+    <string name="settings_dark_theme_hint">Неоновый фон. Выключи, если нужен светлый.</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_value">Русский</string>
+    <string name="settings_language_hint">Курсы и задания пока только на русском</string>
+    <string name="settings_section_learning">Обучение</string>
+    <string name="settings_autosave">Сохранять черновики кода</string>
+    <string name="settings_autosave_hint">Код в заданиях сохраняется на устройстве, пока ты печатаешь</string>
+    <string name="settings_hints">Подсказки в заданиях</string>
+    <string name="settings_hints_hint">Показывать кнопку «Подсказка»</string>
+    <string name="settings_confirm_complete">Подтверждать завершение урока</string>
+    <string name="settings_confirm_complete_hint">Спрашивать перед тем, как отметить урок пройденным</string>
+    <string name="settings_auto_next">Открывать следующий урок сразу</string>
+    <string name="settings_auto_next_hint">После завершения урока переходить к следующему</string>
+    <string name="settings_section_notifications">Уведомления</string>
+    <string name="settings_notifications">Уведомления о наградах</string>
+    <string name="settings_notifications_hint">XP, достижения и уровни. Центр уведомлений в приложении работает всегда.</string>
+    <string name="settings_notifications_blocked">Android не разрешает уведомления для PyMaster. Разреши их в настройках телефона.</string>
+    <string name="settings_section_data">Данные</string>
+    <string name="settings_data_view">Просмотр локальных данных</string>
+    <string name="settings_data_view_hint">Сколько записей сохранено на этом устройстве</string>
+    <string name="settings_data_title">Локальные данные</string>
+    <string name="settings_reset">Сбросить прогресс</string>
+    <string name="settings_reset_hint">Удалить уроки, задания, XP, достижения и уведомления</string>
+    <string name="settings_reset_title">Сбросить прогресс?</string>
+    <string name="settings_reset_text">Удалятся уроки, задания, XP, достижения, избранное, черновики и уведомления. Отменить это нельзя.</string>
+    <string name="settings_reset_confirm">Сбросить</string>
+    <string name="settings_reset_done">Прогресс сброшен</string>
+    <string name="settings_section_about">О приложении</string>
+    <string name="settings_local_note">Аккаунта и сервера нет: все данные хранятся на этом устройстве</string>
+
+    <!-- Просмотр локальных данных (настройки) -->
+    <string name="data_lessons_started">Уроков начато</string>
+    <string name="data_lessons_completed">Уроков пройдено</string>
+    <string name="data_exercise_drafts">Черновиков заданий</string>
+    <string name="data_xp_records">Записей XP</string>
+    <string name="data_achievements">Достижений</string>
+    <string name="data_favorites">В избранном</string>
+    <string name="data_notifications">Уведомлений</string>
+
+</resources>
