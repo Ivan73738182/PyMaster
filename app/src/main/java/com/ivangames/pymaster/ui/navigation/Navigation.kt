@@ -240,7 +240,7 @@ private fun PyBottomBar(currentRoute: String?, onSelect: (String) -> Unit) {
                 colors = NavigationBarItemDefaults.colors(
                     selectedIconColor = PmPrimary,
                     selectedTextColor = PmPrimary,
-                    selectedIndicatorColor = PmPrimary.copy(alpha = 0.2f),
+                    indicatorColor = PmPrimary.copy(alpha = 0.2f),
                     unselectedIconColor = palette.textSecondary,
                     unselectedTextColor = palette.textSecondary,
                 ),
